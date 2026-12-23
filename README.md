@@ -20,6 +20,10 @@ You need a computer with a keyboard and mouse. Works in current versions of Chro
 
 There is an optional tutorial when you first start the game. You can also open it by pressing P on the title screen.
 
+## Slow computer?
+
+Press G on the title screen to change the graphics quality, or change it in the pause menu. "Very low" runs on much weaker computers.
+
 ## Bosses
 
 Strider, Crab, Train, Ape, Mole and Marionette.
